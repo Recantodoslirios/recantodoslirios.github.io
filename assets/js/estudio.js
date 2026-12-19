@@ -130,6 +130,18 @@
     box.innerHTML = imgs.map(function (g, i) {
       return '<button type="button" data-i="' + i + '" aria-label="Ampliar foto ' + (i + 1) + '"><img src="' + esc(g.src) + '" alt="' + esc(g.alt || c.nome) + '" loading="lazy"></button>';
     }).join("");
+    // celular: 6 fotos e um botão para as outras, para o calendário não ficar 5 telas abaixo
+    if (imgs.length > 6) {
+      box.classList.add("gallery--short");
+      var more = document.createElement("button");
+      more.type = "button"; more.className = "btn btn--dark gallery-more";
+      more.textContent = "Ver as " + imgs.length + " fotos";
+      more.addEventListener("click", function () {
+        box.classList.remove("gallery--short"); more.remove();
+        var b = $all("button", box)[6]; if (b) b.focus({ preventScroll: true });
+      });
+      box.parentNode.insertBefore(more, box.nextSibling);
+    }
     var lb = $("#lightbox"), img = $("img", lb), cap = $("figcaption", lb), idx = 0, lastFocus;
     function show(i) { idx = (i + imgs.length) % imgs.length; img.src = imgs[idx].src; img.alt = imgs[idx].alt || ""; cap.textContent = (idx + 1) + " / " + imgs.length + (imgs[idx].alt ? " — " + imgs[idx].alt : ""); }
     function open(i) { lastFocus = document.activeElement; show(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; $(".lb-close", lb).focus(); }

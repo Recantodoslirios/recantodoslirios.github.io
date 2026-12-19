@@ -84,7 +84,7 @@
       if (ig) { a.href = ig; a.target = "_blank"; a.rel = "noopener"; }
       else (a.closest("li") || a).hidden = true;
     });
-    $all("[data-ig-handle]").forEach(function (el) { if (igHandle(cfg)) el.textContent = igHandle(cfg); });
+    $all("[data-ig-handle]").forEach(function (el) { if (igHandle(cfg)) el.innerHTML = esc(igHandle(cfg)).replace(/([_.])/g, "$1<wbr>"); });
     $all("[data-cfg-mail]").forEach(function (a) {
       if (cfg.email) { a.href = "mailto:" + cfg.email; a.textContent = cfg.email; } else a.closest("li").hidden = true;
     });
@@ -129,6 +129,12 @@
     });
     $all(".nav a").forEach(function (a) {
       a.addEventListener("click", function () { document.body.classList.remove("menu-open"); if (t) t.setAttribute("aria-expanded", "false"); });
+    });
+    // Esc fecha o menu do celular e devolve o foco ao botão
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !document.body.classList.contains("menu-open")) return;
+      document.body.classList.remove("menu-open");
+      if (t) { t.setAttribute("aria-expanded", "false"); t.focus(); }
     });
   }
   function reveals() {
@@ -267,7 +273,21 @@
     var home = hasCoords(cfg.localizacao) ? cfg.localizacao : null;
     var pts = (data.pontos || []).filter(function (p) { return typeof p.lat === "number" && typeof p.lng === "number"; });
 
-    var map = L.map(el, { scrollWheelZoom: false, attributionControl: true, zoomControl: false });
+    var touch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+    var map = L.map(el, { scrollWheelZoom: false, attributionControl: true, zoomControl: false, dragging: !touch });
+    if (touch) {
+      // sem isso, quem rola a página com o dedo em cima do mapa fica "preso" nele
+      var tip = document.createElement("button");
+      tip.type = "button"; tip.className = "map__tip"; tip.textContent = "Toque para mover o mapa";
+      el.appendChild(tip);
+      var ativar = function () { map.dragging.enable(); tip.hidden = true; };
+      tip.addEventListener("click", function (e) { e.stopPropagation(); ativar(); });
+      map.on("click", ativar);
+      // ao sair da tela, volta a deixar a página rolar livre
+      if ("IntersectionObserver" in window) new IntersectionObserver(function (en) {
+        if (!en[0].isIntersecting && map.dragging.enabled()) { map.dragging.disable(); tip.hidden = false; }
+      }).observe(el);
+    }
     L.control.zoom({ zoomInTitle: "Aproximar o mapa", zoomOutTitle: "Afastar o mapa" }).addTo(map);
     // botões de zoom: o Leaflet usa <a href="#">; viram botões de verdade para leitores de tela e teclado
     $all(".leaflet-control-zoom a", el).forEach(function (a) {
@@ -358,7 +378,7 @@
       box.innerHTML = pts.map(function (p) {
         var img = safeUrl(p.imagem), d = distText(p, home);
         var link = "https://www.google.com/maps/search/?api=1&query=" + p.lat + "," + p.lng;
-        return '<li class="reveal"><figure>' + (img ? '<img src="' + esc(img) + '" alt="' + esc(p.imagemAlt || p.nome + ", " + p.cidade) + '" loading="lazy">' : "") +
+        return '<li class="reveal"><figure>' + (img ? '<img src="' + esc(img) + '"' + srcsetPasseio(img) + ' alt="' + esc(p.imagemAlt || p.nome + ", " + p.cidade) + '" loading="lazy">' : "") +
           "<figcaption>" + credit(p.credito) + "</figcaption></figure>" +
           '<span class="city">' + esc(p.cidade || "") + (d ? " · " + esc(d) : "") + "</span><h3>" + esc(p.nome) + "</h3><p>" + esc(p.descricao || "") + "</p>" +
           '<a class="link-arrow" target="_blank" rel="noopener" href="' + esc(link) + '">Ver no mapa</a></li>';
@@ -410,12 +430,34 @@
     $all('input[type="date"]').forEach(function (i) { i.min = today.toISOString().slice(0, 10); });
   }
 
+  /* ---------- carrosséis do celular: pontinhos mostram que dá para deslizar ---------- */
+  function swipeDots() {
+    $all(".manifesto__cols").forEach(function (box) {
+      var items = box.children; if (items.length < 2) return;
+      var dots = document.createElement("div");
+      dots.className = "swipe-dots"; dots.setAttribute("aria-hidden", "true");
+      for (var i = 0; i < items.length; i++) dots.appendChild(document.createElement("span"));
+      box.parentNode.insertBefore(dots, box.nextSibling);
+      function mark() {
+        var w = items[0].getBoundingClientRect().width || 1, n = Math.round(box.scrollLeft / w);
+        if (box.scrollLeft + box.clientWidth >= box.scrollWidth - 4) n = items.length - 1; // chegou ao fim
+        $all("span", dots).forEach(function (d, j) { d.classList.toggle("on", j === n); });
+      }
+      box.addEventListener("scroll", mark, { passive: true }); mark();
+    });
+  }
+  /* fotos dos passeios: versão de 800 px para o celular (arquivo-800.jpg ao lado do original) */
+  function srcsetPasseio(src) {
+    return /\/assets\/img\/passeios\/[^/]+\.jpg$/.test(src)
+      ? ' srcset="' + esc(src.replace(/\.jpg$/, "-800.jpg")) + ' 800w, ' + esc(src) + ' 1600w" sizes="(max-width: 800px) 100vw, 50vw"' : "";
+  }
+
   /* ---------- inicialização ---------- */
   var ready = getJSON("/content/config.json").catch(function () { return {}; });
   window.AC = { getJSON: getJSON, esc: esc, safeUrl: safeUrl, waLink: waLink, fmtDate: fmtDate, loadEstudio: loadEstudio, config: ready, reveals: reveals, $: $, $all: $all, igEmbed: igEmbed, loadIgScript: loadIgScript };
 
   document.addEventListener("DOMContentLoaded", function () {
-    header(); reveals();
+    header(); reveals(); swipeDots();
     var y = $("#year"); if (y) y.textContent = new Date().getFullYear();
     ready.then(function (cfg) {
       applyConfig(cfg);

@@ -83,7 +83,7 @@ O site é estático: não tem banco de dados, login, painel nem formulário que 
 
 ## Créditos das fotos dos passeios
 
-As fotos de `assets/img/passeios/` vêm do Wikimedia Commons, com licenças livres (CC BY, CC BY-SA, CC0 e domínio público). Autor e licença de cada uma estão em `content/entorno.json` e aparecem embaixo de cada foto na página de passeios. Se trocar uma foto, troque também o crédito.
+As fotos de `assets/img/passeios/` vêm do Wikimedia Commons, com licenças livres (CC BY, CC BY-SA, CC0 e domínio público). Autor e licença de cada uma estão em `content/entorno.json` e aparecem embaixo de cada foto na página de passeios. Se trocar uma foto, troque também o crédito. Cada foto tem também uma versão leve para o celular, com `-800` no nome (por exemplo `sao-jose-beira-mar-800.jpg`). Gere com `ferramentas\otimizar-foto.ps1 -Max 800`.
 
 ## Estrutura
 

@@ -754,3 +754,60 @@ figure.reel-tile { margin: 0; }
 
 /* nomes de perfil longos quebram linha no celular */
 [data-ig-handle] { overflow-wrap: anywhere; }
+
+/* ==========================================================================
+   Celular: experiência de toque
+   ========================================================================== */
+/* toques sem atraso e sem o "flash" cinza do navegador */
+a, button, select, label, summary { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+/* foco visível para quem navega pelo teclado */
+:focus-visible { outline: 2px solid var(--wood); outline-offset: 3px; }
+/* o cabeçalho fixo não cobre o título ao pular para uma seção (#sobre, #contato…) */
+html { scroll-padding-top: 88px; }
+/* a barra de endereço do celular não faz o topo "pular" */
+.page-hero { min-height: 78svh; }
+
+/* pontinhos dos carrosséis de deslizar */
+.swipe-dots { display: none; }
+
+/* mapa: aviso para mover com o dedo */
+.map { position: relative; }
+.map__tip {
+  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 500;
+  font: 500 .74rem var(--sans); letter-spacing: .12em; text-transform: uppercase; white-space: nowrap;
+  padding: .85em 1.3em; border: 0; border-radius: 999px; background: rgba(31, 59, 68, .88); color: #fff; cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .2);
+}
+.map__tip[hidden] { display: none; }
+
+/* galeria: botão "ver todas" só existe no celular */
+.gallery-more { display: none; }
+
+@media (max-width: 700px) {
+  :root { --section: 64px; }
+
+  .swipe-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+  .swipe-dots span { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .22; transition: opacity .3s, transform .3s; }
+  .swipe-dots span.on { opacity: .8; transform: scale(1.25); }
+
+  .gallery--short > button:nth-child(n+7) { display: none; }
+  .gallery-more { display: flex; width: 100%; margin-top: 14px; }
+
+  /* textos sobre foto: mais contraste */
+  .page-hero .eyebrow, .hero .eyebrow, .band .eyebrow { text-shadow: 0 1px 10px rgba(0, 0, 0, .55); }
+
+  /* links do rodapé com área de toque confortável (mín. 44 px) */
+  .site-footer li { margin: 0; }
+  .site-footer li a { display: inline-block; padding: 11px 0; }
+  /* espaço para o botão do WhatsApp não cobrir a última linha */
+  .site-footer { padding-bottom: 96px; }
+
+  /* botões que ocupam a largura toda são mais fáceis de tocar */
+  .hero .btn, .page-hero .btn, .cta-final .btn { width: 100%; }
+  .wa-float { right: 16px; bottom: 16px; width: 56px; height: 56px; }
+}
+@media (max-width: 700px) {
+  /* contato: rótulo em cima, valor embaixo, para o @ do Instagram caber numa linha */
+  .contact__channels li { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
+  .contact__channels li > span { padding-top: 0; }
+}
