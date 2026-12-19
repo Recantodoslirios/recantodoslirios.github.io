@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pagamento/
+
+Sitemap: https://recantodoslirios.github.io/sitemap.xml

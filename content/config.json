@@ -1,0 +1,32 @@
+{
+  "nome": "Recanto dos Lírios",
+  "slogan": "Onde o conforto encontra a tranquilidade e cada hóspede é recebido com carinho.",
+  "dominio": "https://recantodoslirios.github.io",
+  "whatsapp": "5548998335706",
+  "whatsappMensagemPadrao": "Olá! Encontrei o Recanto dos Lírios pelo site e gostaria de mais informações sobre os estúdios.",
+  "instagram": "recanto_dos_lirios_sao_jose_sc",
+  "email": "",
+  "endereco": "Rua Maurino Prim",
+  "bairro": "Forquilhas",
+  "cidade": "São José",
+  "estado": "SC",
+  "cep": "",
+  "localizacao": {
+    "lat": -27.5655907,
+    "lng": -48.6696057
+  },
+  "googleMapsLink": "https://share.google/LAAJSwoYD1w3lg5wY",
+  "googleAvaliacoesLink": "",
+  "airbnbPerfilLink": "",
+  "checkin": "",
+  "checkout": "",
+  "pagamento": {
+    "pixChave": "",
+    "pixTipo": "Chave aleatória",
+    "pixTitular": "",
+    "pixBanco": "",
+    "pixCidade": "Sao Jose",
+    "cartao": "",
+    "aviso": "Pague somente depois que confirmarmos as datas pelo WhatsApp."
+  }
+}

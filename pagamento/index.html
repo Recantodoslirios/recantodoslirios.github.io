@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com https://www.instagram.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.tile.openstreetmap.org https://unpkg.com; frame-src https://www.instagram.com; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagamento | Recanto dos Lírios</title>
+  <meta name="description" content="Pague sua hospedagem no Recanto dos Lírios por Pix, depois da confirmação das datas pelo WhatsApp.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1f3b44">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/lirio.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/vendor/qrcode.js" defer></script>
+  <script src="../assets/js/pagamento.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="wrap site-header__bar">
+    <a class="brand" href="../index.html" aria-label="Recanto dos Lírios — página inicial">
+      <img class="brand__mark" src="../assets/img/lirio.svg" alt="" width="40" height="40">
+      <span class="brand__word">Recanto dos Lírios<small>Estúdios · São José/SC</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="../estudios/index.html">Estúdios</a>
+      <a href="../index.html#sobre">Sobre nós</a>
+      <a href="../passeios/index.html">Passeios</a>
+      <a href="../index.html#entorno">Localização</a>
+      <a href="../index.html#contato">Contato</a>
+      <a class="btn btn--light" href="../estudios/index.html#disponibilidade">Consultar datas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="page-hero page-hero--short">
+    <img src="../assets/img/estudio-cama-iluminacao.jpg" alt="Cama do estúdio do Recanto dos Lírios com iluminação embutida" fetchpriority="high">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Você está em"><a href="../index.html">Início</a> / Pagamento</nav>
+      <span class="eyebrow">Reserva direta</span>
+      <h1>Pagamento da <em>hospedagem.</em></h1>
+      <p>Pix com QR Code e copia e cola. A reserva fica confirmada assim que recebemos o comprovante.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap pay" id="pay" aria-live="polite"><p class="muted">Carregando…</p></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div>
+        <p class="footer-brand"><img src="../assets/img/lirio.svg" alt="" width="44" height="44">Recanto dos Lírios</p>
+        <p class="muted" style="max-width:24em">Onde o conforto encontra a tranquilidade e cada hóspede é recebido com carinho. Estúdios em São José, na Grande Florianópolis.</p>
+      </div>
+      <div>
+        <h4>Hospedagem</h4>
+        <ul><li><a href="../estudios/index.html">Os estúdios</a></li><li><a href="../estudios/index.html#disponibilidade">Disponibilidade</a></li><li><a href="../pagamento/index.html">Formas de pagamento</a></li></ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="../index.html#sobre">Sobre nós</a></li><li><a href="../passeios/index.html">Passeios e praias</a></li><li><a href="../index.html#entorno">Localização</a></li></ul>
+      </div>
+      <div>
+        <h4>Fale com a gente</h4>
+        <ul><li><a href="#" data-wa="">WhatsApp</a></li><li><a href="#" data-ig>Instagram</a></li><li><a href="../index.html#contato">Formulário de contato</a></li></ul>
+      </div>
+    </div>
+    <div class="site-footer__base"><span>© <span id="year"></span> Recanto dos Lírios · São José, SC</span><span>Reservas confirmadas somente pelo WhatsApp.</span></div>
+  </div>
+</footer>
+</body>
+</html>

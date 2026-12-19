@@ -1,0 +1,150 @@
+{
+  "nome": "Nossos estúdios",
+  "unidadesTexto": "2 estúdios iguais",
+  "unidades": [
+    {
+      "slug": "estudio-1",
+      "nome": "Estúdio 1"
+    },
+    {
+      "slug": "estudio-2",
+      "nome": "Estúdio 2"
+    }
+  ],
+  "chamada": "Modernidade, praticidade e aconchego, pertinho de Floripa.",
+  "resumo": "Dois estúdios iguais, construídos em containers marítimos: privativos, climatizados e equipados para uma estadia tranquila em São José, na Grande Florianópolis.",
+  "descricao": [
+    "Nossos estúdios, construídos em containers marítimos, combinam modernidade, praticidade e aconchego. São espaços privativos, climatizados e equipados para proporcionar uma estadia tranquila, com toda a comodidade que você merece.",
+    "Contamos com cozinha equipada, Wi-Fi, Smart TV, banheiro privativo, estacionamento gratuito e acesso por senha digital, garantindo mais autonomia e praticidade durante sua hospedagem.",
+    "São dois estúdios iguais. Vem em grupo ou com outra família? Dá para reservar os dois juntos."
+  ],
+  "capacidade": null,
+  "camas": "",
+  "metragem": null,
+  "petFriendly": "",
+  "taxaPet": "",
+  "preco": {
+    "aPartirDe": "",
+    "observacao": ""
+  },
+  "minimoNoites": null,
+  "avaliacao": {
+    "nota": "",
+    "total": null,
+    "origem": "",
+    "link": ""
+  },
+  "destaques": [
+    "Estúdios privativos em container marítimo",
+    "Climatizados",
+    "Cozinha equipada",
+    "Wi-Fi e Smart TV",
+    "Estacionamento gratuito",
+    "Acesso por senha digital",
+    "Café à sua disposição"
+  ],
+  "comodidades": [
+    "Ar-condicionado",
+    "Wi-Fi",
+    "Smart TV",
+    "Banheiro privativo com box de vidro",
+    "Secador de cabelo",
+    "Cozinha equipada com bancada de granito",
+    "Cooktop de indução",
+    "Geladeira",
+    "Micro-ondas",
+    "Cafeteira, chaleira elétrica e garrafa térmica",
+    "Panelas, louças, taças, copos e talheres",
+    "Armário com roupa de cama",
+    "Estacionamento gratuito",
+    "Acesso por senha digital"
+  ],
+  "imagemCapa": "/assets/img/estudio-quarto-cozinha.jpg",
+  "imagemCapaAlt": "Estúdio do Recanto dos Lírios com cama, cozinha e bancada de granito",
+  "galeria": [
+    {
+      "src": "/assets/img/estudio-cama-iluminacao.jpg",
+      "alt": "Cama de casal com cabeceira em armários brancos e iluminação embutida, com a cozinha ao fundo"
+    },
+    {
+      "src": "/assets/img/estudio-quarto-cozinha.jpg",
+      "alt": "Visão geral do estúdio: cama, cozinha com bancada de granito e armários brancos"
+    },
+    {
+      "src": "/assets/img/estudio-cozinha-porta-banheiro.jpg",
+      "alt": "Cozinha do estúdio com acesso ao banheiro e ar-condicionado acima da porta"
+    },
+    {
+      "src": "/assets/img/estudio-cozinha-cooktop-cesta.jpg",
+      "alt": "Bancada de granito com cooktop de indução, micro-ondas e cesta com lanches"
+    },
+    {
+      "src": "/assets/img/estudio-cozinha-bancada.jpg",
+      "alt": "Cozinha em L com pia, bancada de granito e cantinho do café"
+    },
+    {
+      "src": "/assets/img/estudio-cozinha-geladeira.jpg",
+      "alt": "Cozinha completa com geladeira, armários brancos e bancada"
+    },
+    {
+      "src": "/assets/img/estudio-cozinha-pia.jpg",
+      "alt": "Pia e cooktop de indução com cafeteira, garrafa térmica e utensílios"
+    },
+    {
+      "src": "/assets/img/estudio-geladeira.jpg",
+      "alt": "Geladeira ao lado da cozinha do estúdio"
+    },
+    {
+      "src": "/assets/img/estudio-cantinho-do-cafe.jpg",
+      "alt": "Cantinho do café com garrafa térmica, potes de vidro e bandeja"
+    },
+    {
+      "src": "/assets/img/estudio-mesa-posta.jpg",
+      "alt": "Mesa posta para dois com louças azuis e brancas e xícaras"
+    },
+    {
+      "src": "/assets/img/estudio-tacas-copos-loucas.jpg",
+      "alt": "Armário com taças, copos e pratos"
+    },
+    {
+      "src": "/assets/img/estudio-panelas-chaleira.jpg",
+      "alt": "Armário com panelas e chaleira elétrica"
+    },
+    {
+      "src": "/assets/img/estudio-talheres.jpg",
+      "alt": "Organizador com talheres, facas e abridor ao lado do cooktop"
+    },
+    {
+      "src": "/assets/img/estudio-micro-ondas.jpg",
+      "alt": "Micro-ondas embutido no armário"
+    },
+    {
+      "src": "/assets/img/estudio-banheiro-box.jpg",
+      "alt": "Banheiro com revestimento de mármore, box de vidro e iluminação no nicho"
+    },
+    {
+      "src": "/assets/img/estudio-banheiro-pia.jpg",
+      "alt": "Banheiro com pia, espelho e janela"
+    },
+    {
+      "src": "/assets/img/estudio-secador-de-cabelo.jpg",
+      "alt": "Secador de cabelo de parede no banheiro"
+    },
+    {
+      "src": "/assets/img/estudio-papel-higienico-boas-vindas.jpg",
+      "alt": "Detalhe de boas-vindas no banheiro"
+    },
+    {
+      "src": "/assets/img/estudio-armario-roupa-de-cama.jpg",
+      "alt": "Armário com cobertores e roupa de cama"
+    },
+    {
+      "src": "/assets/img/lirios-vaso.jpg",
+      "alt": "Lírios cor-de-rosa em um vaso branco"
+    }
+  ],
+  "seo": {
+    "titulo": "Estúdios em São José SC, pertinho de Floripa | Recanto dos Lírios",
+    "descricao": "Dois estúdios privativos e climatizados em São José, na Grande Florianópolis, com cozinha equipada, Wi-Fi, Smart TV e estacionamento grátis. Consulte as datas."
+  }
+}

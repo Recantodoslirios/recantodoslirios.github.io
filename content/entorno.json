@@ -1,0 +1,320 @@
+{
+  "fonteCoordenadas": "OpenStreetMap (Nominatim), consultado em dezembro de 2026",
+  "fonteDistancias": "Distâncias e tempos de carro informados pela anfitriã (aproximados; variam com rota e trânsito)",
+  "pontos": [
+    {
+      "nome": "Arena Opus",
+      "categoria": "passeio",
+      "cidade": "São José",
+      "regiao": "sao-jose",
+      "lat": -27.595792,
+      "lng": -48.677548,
+      "distancia": "6 km · 10 min",
+      "descricao": "Espaço de shows e grandes eventos em São José."
+    },
+    {
+      "nome": "Beira-Mar de São José",
+      "categoria": "passeio",
+      "cidade": "São José",
+      "regiao": "sao-jose",
+      "lat": -27.601463,
+      "lng": -48.607464,
+      "distancia": "6 km · 10 min",
+      "descricao": "Orla com calçadão e ciclovia, de frente para a baía e a Ilha de Santa Catarina.",
+      "imagem": "/assets/img/passeios/sao-jose-beira-mar.jpg",
+      "imagemAlt": "Barcos na baía em frente à Beira-Mar de São José, com a Ilha de Santa Catarina ao fundo",
+      "credito": {
+        "autor": "Paulesca",
+        "licenca": "CC0",
+        "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Beira_mar_de_S%C3%A3o_Jos%C3%A9_-_Ana_Paula_(02).jpg"
+      }
+    },
+    {
+      "nome": "Centro Histórico de São José",
+      "categoria": "passeio",
+      "cidade": "São José",
+      "regiao": "sao-jose",
+      "lat": -27.61624,
+      "lng": -48.627016,
+      "distancia": "7 km · 12 min",
+      "descricao": "Casario colonial e a Igreja Matriz, num dos núcleos de colonização açoriana mais antigos de Santa Catarina.",
+      "imagem": "/assets/img/passeios/sao-jose-igreja-matriz.jpg",
+      "imagemAlt": "Igreja Matriz de São José, branca com detalhes em amarelo, no centro histórico",
+      "credito": {
+        "autor": "Et27ju7",
+        "licenca": "CC0",
+        "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Igreja-matriz-sj.png"
+      }
+    },
+    {
+      "nome": "Praia Comprida",
+      "categoria": "praia",
+      "cidade": "São José",
+      "regiao": "sao-jose",
+      "lat": -27.604196,
+      "lng": -48.625191,
+      "distancia": "6 km · 10 min",
+      "descricao": "Praia de baía em São José, perto do centro histórico, com vista para a Ilha."
+    },
+    {
+      "nome": "Praia de Itaguaçu",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.614656,
+      "lng": -48.59155,
+      "distancia": "10 km · 15 min",
+      "descricao": "Praia de baía no continente, conhecida pelas pedras e pelo pôr do sol."
+    },
+    {
+      "nome": "Praia do Meio (Coqueiros)",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.613842,
+      "lng": -48.585673,
+      "distancia": "11 km · 18 min",
+      "descricao": "Pequena praia de baía no bairro Coqueiros, com calçadão."
+    },
+    {
+      "nome": "Aeroporto Internacional Hercílio Luz",
+      "categoria": "servico",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.670064,
+      "lng": -48.544988,
+      "distancia": "18 km · 25 min",
+      "descricao": "Aeroporto Internacional de Florianópolis."
+    },
+    {
+      "nome": "Praia de Fora",
+      "categoria": "praia",
+      "cidade": "Palhoça",
+      "regiao": "palhoca",
+      "lat": -27.747758,
+      "lng": -48.6268,
+      "distancia": "20 km · 25 min",
+      "descricao": "Praia de baía na Enseada de Brito, em Palhoça."
+    },
+    {
+      "nome": "Centro Histórico de Florianópolis",
+      "categoria": "passeio",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.597639,
+      "lng": -48.549858,
+      "distancia": "15 km",
+      "descricao": "Praça XV, a figueira centenária, o Mercado Público e a Catedral."
+    },
+    {
+      "nome": "Ponte Hercílio Luz",
+      "categoria": "passeio",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.59382,
+      "lng": -48.565443,
+      "distancia": "",
+      "descricao": "Cartão-postal de Florianópolis: a ponte pênsil inaugurada em 1926 liga a Ilha ao continente.",
+      "imagem": "/assets/img/passeios/floripa-ponte-hercilio-luz.jpg",
+      "imagemAlt": "Ponte Hercílio Luz, ponte pênsil de aço que liga a Ilha de Santa Catarina ao continente",
+      "credito": {
+        "autor": "Daniel Becher",
+        "licenca": "CC BY 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ponte_Herc%C3%ADlio_Luz,_Florian%C3%B3polis.jpg"
+      }
+    },
+    {
+      "nome": "Beira-Mar Norte",
+      "categoria": "passeio",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.584709,
+      "lng": -48.547699,
+      "distancia": "",
+      "descricao": "Avenida à beira da baía, com calçadão para caminhar, pedalar e ver o pôr do sol.",
+      "imagem": "/assets/img/passeios/floripa-beira-mar-norte.jpg",
+      "imagemAlt": "Calçadão da Avenida Beira-Mar Norte com prédios e a baía de Florianópolis",
+      "credito": {
+        "autor": "Rachmaninoff",
+        "licenca": "CC BY-SA 4.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Av_Beira-Mar_Norte_fev_2016.jpg"
+      }
+    },
+    {
+      "nome": "Santo Antônio de Lisboa",
+      "categoria": "passeio",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.504924,
+      "lng": -48.511984,
+      "distancia": "",
+      "descricao": "Bairro histórico de colonização açoriana, com casario colonial, frutos do mar e pôr do sol sobre a baía.",
+      "imagem": "/assets/img/passeios/floripa-santo-antonio-de-lisboa.jpg",
+      "imagemAlt": "Bonecas namoradeiras na janela de uma casa colonial em Santo Antônio de Lisboa",
+      "credito": {
+        "autor": "Simplus Menegati",
+        "licenca": "CC BY-SA 4.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Namoradeiras_na_Janela,_em_Santo_Ant%C3%B4nio_de_Lisboa,_Florian%C3%B3polis,_SC._01.jpg"
+      }
+    },
+    {
+      "nome": "Lagoa da Conceição",
+      "categoria": "passeio",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.569719,
+      "lng": -48.451581,
+      "distancia": "",
+      "descricao": "O coração da Ilha: lagoa cercada de morros e dunas, com bares e restaurantes.",
+      "imagem": "/assets/img/passeios/floripa-lagoa-da-conceicao.jpg",
+      "imagemAlt": "Vista do alto da Lagoa da Conceição, com luneta em primeiro plano",
+      "credito": {
+        "autor": "Daniel Vianna/MTur",
+        "licenca": "Public domain",
+        "licencaUrl": "",
+        "pagina": "https://commons.wikimedia.org/wiki/File:DanielVianna_Lagoa_da_Concei%C3%A7%C3%A3o_Florian%C3%B3polis_SC_(27699689208).jpg"
+      }
+    },
+    {
+      "nome": "Praia da Joaquina",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.63428,
+      "lng": -48.454352,
+      "distancia": "22,5 km · 30 min",
+      "descricao": "Famosa pelo surfe e pelas dunas, onde se pratica sandboard."
+    },
+    {
+      "nome": "Praia do Campeche",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.685929,
+      "lng": -48.480497,
+      "distancia": "22 km · 30 min",
+      "descricao": "Praia de mar aberto no sul da Ilha, de areia branca, com a Ilha do Campeche em frente."
+    },
+    {
+      "nome": "Ribeirão da Ilha",
+      "categoria": "passeio",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.768156,
+      "lng": -48.566158,
+      "distancia": "24 km · 35 min",
+      "descricao": "Vila de colonização açoriana no sul da Ilha, conhecida pelas ostras e pelo casario histórico."
+    },
+    {
+      "nome": "Praia da Armação",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.736035,
+      "lng": -48.507903,
+      "distancia": "27 km · 35 min",
+      "descricao": "Vila de pescadores no sul da Ilha, de onde saem barcos para a Ilha do Campeche."
+    },
+    {
+      "nome": "Praia Mole",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.603433,
+      "lng": -48.437007,
+      "distancia": "28 km · 35 min",
+      "descricao": "Praia de mar aberto cercada por morros, muito procurada por surfistas."
+    },
+    {
+      "nome": "Praia da Daniela",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.448874,
+      "lng": -48.538376,
+      "distancia": "28 km · 35 min",
+      "descricao": "Praia de águas calmas e rasas no norte da Ilha."
+    },
+    {
+      "nome": "Praia do Matadeiro",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.754367,
+      "lng": -48.498982,
+      "distancia": "30 km · 45 min",
+      "descricao": "Praia pequena e preservada, com acesso a pé a partir da Armação."
+    },
+    {
+      "nome": "Canasvieiras",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.426813,
+      "lng": -48.454791,
+      "distancia": "32 km · 45 min",
+      "descricao": "Praia de águas calmas no norte da Ilha, com muito comércio e serviços."
+    },
+    {
+      "nome": "Jurerê Internacional",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.444066,
+      "lng": -48.499129,
+      "distancia": "34 km · 45 min",
+      "descricao": "Praia de águas calmas no norte da Ilha, com beach clubs e o bairro planejado de mesmo nome.",
+      "imagem": "/assets/img/passeios/floripa-jurere-internacional.jpg",
+      "imagemAlt": "Faixa de areia e mar calmo da Praia de Jurerê Internacional",
+      "credito": {
+        "autor": "Rafael Bernardino Mattei",
+        "licenca": "CC BY-SA 3.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Praia_de_Jurer%C3%AA_Internacional_(cropped).JPG"
+      }
+    },
+    {
+      "nome": "Praia dos Ingleses",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.429447,
+      "lng": -48.396534,
+      "distancia": "35 km · 50 min",
+      "descricao": "Uma das praias mais movimentadas do norte da Ilha, com dunas e boa estrutura."
+    },
+    {
+      "nome": "Pântano do Sul",
+      "categoria": "praia",
+      "cidade": "Florianópolis",
+      "regiao": "florianopolis",
+      "lat": -27.785714,
+      "lng": -48.526186,
+      "distancia": "35 km · 50 min",
+      "descricao": "Vila de pescadores no extremo sul da Ilha, com restaurantes de frutos do mar."
+    },
+    {
+      "nome": "Guarda do Embaú",
+      "categoria": "praia",
+      "cidade": "Palhoça",
+      "regiao": "palhoca",
+      "lat": -27.902124,
+      "lng": -48.592366,
+      "distancia": "",
+      "descricao": "Praia de surfe onde o rio encontra o mar, numa área de preservação ao sul de Florianópolis.",
+      "imagem": "/assets/img/passeios/palhoca-guarda-do-embau.jpg",
+      "imagemAlt": "Praia da Guarda do Embaú com morro coberto de mata e o rio encontrando o mar",
+      "credito": {
+        "autor": "Rodrigo Soldon",
+        "licenca": "CC BY 2.0",
+        "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Guarda_do_Emba%C3%BA,_Santa_Catarina,_Brasil_(3591497314).jpg"
+      }
+    }
+  ]
+}

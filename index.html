@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com https://www.instagram.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.tile.openstreetmap.org https://unpkg.com; frame-src https://www.instagram.com; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recanto dos Lírios | Estúdios em São José SC, pertinho de Floripa</title>
+  <meta name="description" content="Estúdios privativos e climatizados em São José, na Grande Florianópolis, perto das melhores praias de Floripa. Cozinha equipada, Wi-Fi, Smart TV e estacionamento grátis.">
+  <meta name="theme-color" content="#1f3b44">
+  <link rel="canonical" href="https://recantodoslirios.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Recanto dos Lírios">
+  <meta property="og:title" content="Recanto dos Lírios | Seu refúgio pertinho de Floripa">
+  <meta property="og:description" content="Mais do que uma hospedagem, um lugar para se sentir em casa. Estúdios em São José, na Grande Florianópolis.">
+  <meta property="og:image" content="https://recantodoslirios.github.io/assets/img/estudio-cama-iluminacao.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/img/lirio.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" as="image" href="assets/img/estudio-cama-iluminacao.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Recanto dos Lírios",
+    "slogan": "Onde o conforto encontra a tranquilidade e cada hóspede é recebido com carinho.",
+    "description": "Estúdios privativos e climatizados, construídos em containers marítimos, em São José, na Grande Florianópolis.",
+    "url": "https://recantodoslirios.github.io/",
+    "image": ["https://recantodoslirios.github.io/assets/img/estudio-cama-iluminacao.jpg", "https://recantodoslirios.github.io/assets/img/estudio-quarto-cozinha.jpg"],
+    "logo": "https://recantodoslirios.github.io/assets/img/lirio.svg",
+    "address": { "@type": "PostalAddress", "streetAddress": "Rua Maurino Prim", "addressLocality": "São José", "addressRegion": "SC", "addressCountry": "BR" },
+    "telephone": "+55 48 99833-5706",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Ar-condicionado", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Cozinha equipada", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Estacionamento gratuito", "value": true }
+    ],
+    "containsPlace": [
+      { "@type": "Accommodation", "name": "Estúdio 1", "url": "https://recantodoslirios.github.io/estudios/" },
+      { "@type": "Accommodation", "name": "Estúdio 2", "url": "https://recantodoslirios.github.io/estudios/" }
+    ]
+  }
+  </script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="wrap site-header__bar">
+    <a class="brand" href="index.html" aria-label="Recanto dos Lírios — página inicial">
+      <img class="brand__mark" src="assets/img/lirio.svg" alt="" width="40" height="40">
+      <span class="brand__word">Recanto dos Lírios<small>Estúdios · São José/SC</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="estudios/index.html">Estúdios</a>
+      <a href="index.html#sobre">Sobre nós</a>
+      <a href="passeios/index.html">Passeios</a>
+      <a href="index.html#entorno">Localização</a>
+      <a href="index.html#contato">Contato</a>
+      <a class="btn btn--light" href="estudios/index.html#disponibilidade">Consultar datas</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero" aria-label="Apresentação">
+    <div class="hero__text">
+      <h1><span class="eyebrow">Estúdios em São José · Grande Florianópolis</span>Seu refúgio <em>pertinho de Floripa.</em></h1>
+      <p class="hero__sub">Mais do que uma hospedagem, um lugar para se sentir em casa. Estúdios privativos, climatizados e equipados, perto das praias e dos passeios da Ilha.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="estudios/index.html">Conheça os estúdios</a>
+        <a class="btn btn--light" href="estudios/index.html#disponibilidade">Consultar disponibilidade</a>
+      </div>
+      <div class="hero__social">
+        <a href="#contato" data-wa=""><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.6A12 12 0 1 0 16 3Z"/></svg>WhatsApp</a>
+        <a href="#" data-ig><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></svg><span data-ig-handle>Instagram</span></a>
+      </div>
+    </div>
+    <div class="hero__media" id="hero-media">
+      <img class="m1" src="assets/img/estudio-cama-iluminacao.jpg" alt="Cama de casal com iluminação embutida no estúdio do Recanto dos Lírios" fetchpriority="high">
+      <img class="m2" src="assets/img/lirios-vaso.jpg" alt="Lírios cor-de-rosa em um vaso branco" loading="lazy">
+    </div>
+    <a class="hero__scroll" href="#sobre">Role</a>
+  </section>
+
+  <!-- SOBRE NÓS (texto da Carla e do Leonardo) -->
+  <section class="section manifesto" id="sobre">
+    <div class="wrap">
+      <span class="eyebrow reveal">Recanto dos Lírios</span>
+      <p class="display reveal">Mais do que uma hospedagem, <em>um lugar para se sentir em casa.</em></p>
+      <div class="manifesto__cols">
+        <div class="reveal">
+          <h3 data-n="01">Feito com carinho</h3>
+          <p>Localizado em São José, na Grande Florianópolis, o Recanto dos Lírios nasceu com o propósito de oferecer uma experiência de hospedagem acolhedora, confortável e acessível, onde cada detalhe é pensado com carinho.</p>
+        </div>
+        <div class="reveal">
+          <h3 data-n="02">Moderno e prático</h3>
+          <p>Nossos estúdios, construídos em containers marítimos, combinam modernidade, praticidade e aconchego. São espaços privativos, climatizados e equipados para uma estadia tranquila.</p>
+        </div>
+        <div class="reveal">
+          <h3 data-n="03">Pertinho de tudo</h3>
+          <p>Nossa localização é estratégica para quem deseja conhecer as belas praias de Santa Catarina, explorar os pontos turísticos da Grande Florianópolis, viajar a trabalho ou simplesmente descansar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTÚDIOS -->
+  <section class="section section--sand" id="estudios">
+    <div class="wrap">
+      <div class="stays__intro">
+        <div>
+          <span class="eyebrow">Hospedagem</span>
+          <h2>Conforto e autonomia<br><em>do seu jeito.</em></h2>
+        </div>
+        <p class="lead">Cozinha equipada, Wi-Fi, Smart TV, banheiro privativo, estacionamento gratuito e acesso por senha digital.</p>
+      </div>
+      <div id="stays-list" aria-live="polite">
+        <noscript><p><a href="estudios/index.html">Conheça os estúdios</a></p></noscript>
+      </div>
+      <div class="cta-strip reveal">
+        <p><strong>Suas datas estão livres?</strong> Pergunte direto pelo WhatsApp. A resposta costuma ser rápida.</p>
+        <a class="btn btn--wa" href="#" data-wa="Olá! Vi os estúdios no site do Recanto dos Lírios e quero consultar datas e valores.">Consultar datas no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOSPITALIDADE -->
+  <section class="experience" id="hospitalidade">
+    <div class="experience__grid">
+      <div class="experience__photo">
+        <img src="assets/img/estudio-cantinho-do-cafe.jpg" alt="Cantinho do café com garrafa térmica e potes de vidro no estúdio" loading="lazy">
+      </div>
+      <div class="experience__content">
+        <span class="eyebrow reveal">Hospitalidade</span>
+        <h2 class="reveal">A hospitalidade está <em>nos pequenos detalhes.</em></h2>
+        <ol class="moments">
+          <li class="reveal"><div><strong>O café à sua disposição</strong><span>Para começar o dia sem pressa, antes de sair para a praia.</span></div></li>
+          <li class="reveal"><div><strong>Cuidado com cada ambiente</strong><span>Estúdios limpos, organizados e prontos para você só chegar.</span></div></li>
+          <li class="reveal"><div><strong>Autonomia</strong><span>Acesso por senha digital e estacionamento gratuito: você chega e sai no seu horário.</span></div></li>
+          <li class="reveal"><div><strong>Lazer, trabalho ou descanso</strong><span>Seja para uma viagem de lazer, um compromisso profissional ou alguns dias de descanso.</span></div></li>
+          <li class="reveal"><div><strong>Recebidos com carinho</strong><span>Queremos que você viva momentos especiais e tenha sempre vontade de voltar.</span></div></li>
+        </ol>
+        <p class="signature reveal">Com carinho,<br><span>Carla e Leonardo</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRAIAS (chamada para a página de passeios) -->
+  <section class="band" aria-labelledby="band-title">
+    <img class="band__bg" src="assets/img/passeios/floripa-ponte-hercilio-luz.jpg" alt="Ponte Hercílio Luz, cartão-postal de Florianópolis" loading="lazy">
+    <div class="wrap">
+      <span class="eyebrow" style="color:#e8a9bb">Passeios</span>
+      <h2 id="band-title">Perto das melhores <em>praias de Florianópolis.</em></h2>
+      <p>Hospede-se em São José e explore a Ilha da Magia: a Ponte Hercílio Luz, a Lagoa da Conceição, Santo Antônio de Lisboa, Jurerê e as praias do sul da Ilha.</p>
+      <a class="btn btn--light" href="passeios/index.html">Ver passeios e distâncias</a>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO + MAPA -->
+  <section class="section" id="entorno">
+    <div class="wrap around">
+      <div>
+        <span class="eyebrow reveal">Localização</span>
+        <h2 class="reveal">São José, na <em>Grande Florianópolis.</em></h2>
+        <p class="reveal" style="margin-top:1.4rem">Os estúdios ficam no bairro Forquilhas, em São José, com acesso fácil à BR-101 e à Ilha. Veja no mapa as praias e os passeios, com a distância de carro de cada um.</p>
+        <p class="note" id="map-hint">O ponto exato dos estúdios entra no mapa em breve. Enquanto isso, <a href="#" data-cfg-maps>veja a localização no Google</a> ou peça o endereço completo pelo WhatsApp.</p>
+        <div class="filters" id="poi-filters" role="group" aria-label="Filtrar pontos do mapa"></div>
+        <ul class="poi-list" id="poi-list"></ul>
+        <p class="muted" style="font-size:.82rem;margin-top:1.2rem">Distâncias e tempos de carro aproximados; podem variar conforme a rota e o trânsito. Mapa: © colaboradores do OpenStreetMap.</p>
+      </div>
+      <div class="map" id="map" role="region" aria-label="Mapa interativo de São José e Florianópolis"></div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM (aparece quando houver perfil ou vídeos cadastrados) -->
+  <section class="section section--dark" id="instagram">
+    <div class="wrap">
+      <div class="insta__head">
+        <div>
+          <span class="eyebrow">Instagram</span>
+          <h2>Acompanhe o <em>Recanto dos Lírios.</em></h2>
+        </div>
+        <a class="btn btn--light" href="#" data-ig>Seguir no Instagram</a>
+      </div>
+      <div class="reels" id="reels">
+        <figure class="reel-tile"><img src="assets/img/estudio-quarto-cozinha.jpg" alt="Estúdio com cama e cozinha" loading="lazy"><figcaption>Seu cantinho em São José</figcaption></figure>
+        <figure class="reel-tile"><img src="assets/img/estudio-cozinha-cooktop-cesta.jpg" alt="Cozinha equipada do estúdio" loading="lazy"><figcaption>Cozinha equipada</figcaption></figure>
+        <figure class="reel-tile"><img src="assets/img/estudio-banheiro-box.jpg" alt="Banheiro privativo com box de vidro" loading="lazy"><figcaption>Banheiro privativo</figcaption></figure>
+        <figure class="reel-tile"><img src="assets/img/lirios-vaso.jpg" alt="Lírios cor-de-rosa" loading="lazy"><figcaption>Cada detalhe com carinho</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="section" id="avaliacoes">
+    <div class="wrap" style="text-align:center">
+      <span class="eyebrow">Avaliações</span>
+      <h2>Quem já esteve aqui</h2>
+    </div>
+    <div class="wrap">
+      <div class="reviews-summary" id="reviews-summary" hidden></div>
+      <div class="reviews" id="reviews"></div>
+      <div class="empty-state" id="reviews-empty" hidden>
+        <p>Estamos reunindo as avaliações dos nossos hóspedes para publicar aqui. Se você já se hospedou no Recanto dos Lírios, adoraríamos saber como foi.</p>
+        <div class="actions"><a class="btn btn--dark" href="#" data-wa="Olá! Me hospedei no Recanto dos Lírios e quero deixar meu depoimento:">Enviar meu depoimento</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section--dark" id="contato">
+    <div class="wrap contact">
+      <div>
+        <span class="eyebrow">Contato e reservas</span>
+        <h2>Venha viver essa <em>experiência com a gente.</em></h2>
+        <p class="muted" style="margin-top:1.4rem">Fale direto com a gente pelo WhatsApp: tire suas dúvidas, consulte datas e valores e reserve sem intermediários.</p>
+        <ul class="contact__channels">
+          <li><span>WhatsApp</span><a href="#" data-wa=""><span data-cfg-phone>Conversar agora</span></a></li>
+          <li><span>Instagram</span><a href="#" data-ig><span data-ig-handle>Instagram</span></a></li>
+          <li><span>E-mail</span><a href="#" data-cfg-mail></a></li>
+          <li><span>Endereço</span><a href="#entorno" data-cfg-maps><span data-cfg-address>São José/SC</span></a></li>
+        </ul>
+        <div style="margin-top:2rem"><a class="btn btn--wa" href="#" data-wa="">Falar no WhatsApp</a></div>
+      </div>
+
+      <form class="form" name="contato" data-wa-form>
+        <div class="field full"><label for="f-nome">Nome</label><input id="f-nome" name="nome" required autocomplete="name"></div>
+        <div class="field full"><label for="f-estudios">Estúdios</label>
+          <select id="f-estudios" name="estudios">
+            <option>1 estúdio</option>
+            <option>2 estúdios</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-in">Entrada</label><input id="f-in" name="entrada" type="date"></div>
+        <div class="field"><label for="f-out">Saída</label><input id="f-out" name="saida" type="date"></div>
+        <div class="field full"><label for="f-hosp">Número de hóspedes</label><input id="f-hosp" name="hospedes" placeholder="Ex.: 2 adultos e 1 criança"></div>
+        <div class="field full"><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" placeholder="Conte o que você está planejando"></textarea></div>
+        <div class="full form__actions">
+          <button class="btn btn--wa" type="submit">Enviar pelo WhatsApp</button>
+        </div>
+        <p class="full form__status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div>
+        <p class="footer-brand"><img src="assets/img/lirio.svg" alt="" width="44" height="44">Recanto dos Lírios</p>
+        <p class="muted" style="max-width:24em">Onde o conforto encontra a tranquilidade e cada hóspede é recebido com carinho. Estúdios em São José, na Grande Florianópolis.</p>
+      </div>
+      <div>
+        <h4>Hospedagem</h4>
+        <ul><li><a href="estudios/index.html">Os estúdios</a></li><li><a href="estudios/index.html#disponibilidade">Disponibilidade</a></li><li><a href="pagamento/index.html">Formas de pagamento</a></li></ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html#sobre">Sobre nós</a></li><li><a href="passeios/index.html">Passeios e praias</a></li><li><a href="index.html#entorno">Localização</a></li></ul>
+      </div>
+      <div>
+        <h4>Fale com a gente</h4>
+        <ul><li><a href="#" data-wa="">WhatsApp</a></li><li><a href="#" data-ig>Instagram</a></li><li><a href="index.html#contato">Formulário de contato</a></li></ul>
+      </div>
+    </div>
+    <div class="site-footer__base"><span>© <span id="year"></span> Recanto dos Lírios · São José, SC</span><span>Reservas confirmadas somente pelo WhatsApp.</span></div>
+  </div>
+</footer>
+</body>
+</html>
