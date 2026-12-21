@@ -175,7 +175,7 @@
     if (yes(c.petFriendly)) facts.push(["Pets", "Aceita pets" + (c.taxaPet ? "<br><small class='muted'>" + esc(c.taxaPet) + "</small>" : "")]);
     if (no(c.petFriendly)) facts.push(["Pets", "Não aceita pets"]);
     var preco = c.preco || {};
-    facts.push(["Valores", preco.aPartirDe ? "R$ " + esc(preco.aPartirDe) + " a diária" + (preco.observacao ? "<br><small class='muted'>" + esc(preco.observacao) + "</small>" : "") : pend]);
+    facts.push(["Valores", (preco.aPartirDe ? "R$ " + esc(preco.aPartirDe) + " a diária" : pend) + (preco.observacao ? "<br><small class='muted'>" + esc(preco.observacao) + "</small>" : "")]);
     if (cfg.checkin) facts.push(["Check-in", esc(cfg.checkin)]);
     if (cfg.checkout) facts.push(["Check-out", esc(cfg.checkout)]);
     if (c.minimoNoites) facts.push(["Estadia mínima", esc(c.minimoNoites) + (c.minimoNoites == 1 ? " noite" : " noites")]);

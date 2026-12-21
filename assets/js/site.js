@@ -157,7 +157,8 @@
     if (c.capacidade) bits.push("até " + esc(c.capacidade) + " pessoas por estúdio");
     if (c.minimoNoites) bits.push("mínimo " + esc(c.minimoNoites) + (c.minimoNoites == 1 ? " noite" : " noites"));
     return '<p class="stay__price">' + (p ? "<strong>R$ " + esc(p) + "</strong> a diária" : "<strong>Valores</strong> sob consulta pelo WhatsApp") +
-      (bits.length ? '<span> · ' + bits.join(" · ") + "</span>" : "") + "</p>";
+      (bits.length ? '<span> · ' + bits.join(" · ") + "</span>" : "") +
+      ((c.preco || {}).observacao ? "<br><small>" + esc(c.preco.observacao) + ".</small>" : "") + "</p>";
   }
   function renderStay(c) {
     var box = $("#stays-list");
