@@ -1,4 +1,156 @@
 {
-  "resumos": [],
-  "itens": []
+  "resumos": [
+    {
+      "unidade": "Estúdio 1",
+      "origem": "Airbnb",
+      "nota": "4,92",
+      "total": 12,
+      "selos": [
+        "Preferido dos hóspedes",
+        "Nota 5,0 em check-in, comunicação e custo-benefício"
+      ],
+      "link": "https://www.airbnb.com.br/rooms/1772940345172245849"
+    },
+    {
+      "unidade": "Estúdio 2",
+      "origem": "Airbnb",
+      "nota": "5,0",
+      "total": 12,
+      "selos": [
+        "Preferido dos hóspedes · top 5% do Airbnb",
+        "Nota 5,0 em todas as categorias"
+      ],
+      "link": "https://www.airbnb.com.br/rooms/1773645422590206774"
+    }
+  ],
+  "itens": [
+    {
+      "nome": "Emerson",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Simplesmente o melhor Airbnb que já me hospedei na região, tudo novinho, espaço super funcional, pensado com carinho nos detalhes. Já até agendei a próxima estadia!",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Mauro",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Estadia muito tranquila, acomodação muito boa. Anfitrião pensou em cada detalhe, deixando o hóspede como se estivesse em sua própria casa! Parabéns, certamente retornarei mais vezes.",
+      "unidade": "Estúdio 1"
+    },
+    {
+      "nome": "Cheris",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Nossa estadia na casa foi muito boa, chegamos fácil com a localização enviada, tudo estava muito limpo e organizado, cozinha completa, cama confortável e ambiente acolhedor.",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Cleusa",
+      "origem": "Airbnb",
+      "data": "dezembro de 2026",
+      "nota": 5,
+      "texto": "Muito obrigada pela acolhida e pelo carinho! Adoramos a estadia e nos sentimos em casa. Gratidão por tudo! ❤️",
+      "unidade": "Estúdio 1"
+    },
+    {
+      "nome": "Melissa",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Eu amei! A anfitriã é uma querida e me deixou muito confortável e sempre me respondendo e sendo muito gentil. O quarto é um amor, super aconchegante e achei ótimo que tinha comidinhas disponíveis. Muito caprichoso! Obrigada pela estadia",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Davi",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Muito bom o local, super limpo e organizado, perfeito pra casal. Local calmo.",
+      "unidade": "Estúdio 1"
+    },
+    {
+      "nome": "Diana",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Só tenho elogios sobre a hospedagem! Curta, mas muito boa! A Carla é um amor de pessoa, supergentil, responde rapidamente e é muito atenciosa. Sobre a hospedagem, o local tem estacionamento fácil de encontrar. O bairro é afastado, mas amei porque é uma paz e silêncio. O Airbnb é impecável, limpíssimo! Dá para ver que ela cuidou de cada detalhe, desde a roupa de cama até os sabonetes e abajur. Tem TV com multicanais, ar-condicionado, tudo o que se precisa disponível, tudo novinho, muito confortável e explicativo. Eu com certeza recomendo e voltarei! Parabéns pelo capricho e profissionalismo. Nota 10!",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Liandra",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Nossa experiência foi excelente! Desde a chegada, encontramos o espaço impecável, tudo muito limpo e organizado, com roupas de cama supercheirosas. 🥰 Um diferencial muito bacana é o mercadinho disponível no local, com produtos a preços justos. Ainda fomos recebidos com um chocolatinho de mimo, um carinho que faz toda a diferença! ❤️ A anfitriã foi maravilhosa, sempre muito atenciosa e clara em todas as informações desde o primeiro contato. Adoramos a hospedagem e com certeza recomendamos!",
+      "unidade": "Estúdio 1"
+    },
+    {
+      "nome": "Jorge",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Ficamos muito felizes em nos hospedar com a Carla! Buscávamos ficar em um local mais tranquilo e nos surpreendemos especialmente com a organização e como estava tudo novinho. A hospedagem possui tudo de necessário para você se sentir em casa, sendo totalmente equipada com eletrodomésticos para você poder preparar suas refeições com tranquilidade. Além disso, disponibilizam alimentos e bebidas a parte se quiserem comprar, assim evitando a necessidade de se deslocar para comércios. De modo geral, tudo estava perfeito e retornaríamos com certeza.",
+      "unidade": "Estúdio 1"
+    },
+    {
+      "nome": "Ana Gabriela",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Excelente espaço, muito confortável e pensado em todos os detalhes para uma ótima experiência! Nós adoramos!",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Sheila",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Fomos muito bem recebidos, ambiente agradável, organizado e com facilitadores como comidinhas e bebidas disponíveis!",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Claudio",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Local super calmo, estacionamento interno bem fechado, e o Studio super legal muito limpo e tem tudo pra os utensílios pra passar uma temporada. Show mesmo. Parabéns Carla Paola que Deus abençoe grandemente. Muito obrigado",
+      "unidade": "Estúdio 1"
+    },
+    {
+      "nome": "Bruno",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Tudo limpo e organizado, check in fácil e opções para compra dentro da hospedagem!",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Suelen",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Super recomendo,a Carla foi uma pessoa muito prestativa,o lugar estava impecável super aconchegante,tudo muito limpo e organizado",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Alessandra",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Carla foi muito atenciosa e prestativa a todo momento. Recomendo muito 🤍",
+      "unidade": "Estúdio 2"
+    },
+    {
+      "nome": "Nicollas",
+      "origem": "Airbnb",
+      "data": "novembro de 2026",
+      "nota": 5,
+      "texto": "Recomendo para aqueles que querem se sentir em casa. O Airbnb se localiza em um lugar muito pacífico, principalmente em dias de chuva. A Anfitriã é gentil e está sempre ativa para responder qualquer dúvida. Para aqueles que estão a usar o aplicativo pela primeira vez, recomendo muito este Airbnb como PRIMEIRA OPÇÃO. Com certeza voltarei mais vezes pelo preço acessível, comunicação, localização, limpeza e entre outros pontos!!!!",
+      "unidade": "Estúdio 2"
+    }
+  ]
 }

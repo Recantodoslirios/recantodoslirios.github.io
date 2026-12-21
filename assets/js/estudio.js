@@ -182,12 +182,13 @@
     var pg = cfg.pagamento || {};
     if (pg.pixChave) facts.push(["Pagamento", "Pix" + (pg.cartao ? " ou cartão de crédito (" + esc(pg.cartao) + ")" : "") +
       '<br><small class="muted">Depois da confirmação das datas. <a href="' + (window.AC_ROOT || "") + 'pagamento/index.html">Como pagar</a></small>']);
-    var av = c.avaliacao || {};
-    if (av.nota && av.total) {
+    if ((c.regras || []).length) facts.push(["Regras", c.regras.map(esc).join("<br>")]);
+    [].concat(c.avaliacao || []).forEach(function (av) {
+      if (!av.nota || !av.total) return;
       var avLink = AC.safeUrl(av.link);
       var avTxt = "★ " + esc(av.nota) + " · " + esc(av.total) + " avaliações" + (av.origem ? " no " + esc(av.origem) : "");
-      facts.push(["Avaliação", avLink ? '<a href="' + esc(avLink) + '" target="_blank" rel="noopener">' + avTxt + "</a>" : avTxt]);
-    }
+      facts.push([esc(av.unidade || "Avaliação"), avLink ? '<a href="' + esc(avLink) + '" target="_blank" rel="noopener">' + avTxt + "</a>" : avTxt]);
+    });
     $("#facts").innerHTML = facts.map(function (f) { return "<li><span>" + f[0] + "</span><span>" + f[1] + "</span></li>"; }).join("");
 
     $("#highlights").innerHTML = (c.destaques || []).map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("");
@@ -224,7 +225,10 @@
         "<li><span>Entrada</span><span>" + (s ? AC.fmtDate(s) : "—") + "</span></li>" +
         "<li><span>Saída</span><span>" + (e ? AC.fmtDate(e) : "—") + "</span></li>" +
         "<li><span>Noites</span><span>" + (n || "—") + "</span></li>";
-      warn.textContent = c.minimoNoites && n && n < c.minimoNoites ? "Atenção: a estadia mínima é de " + c.minimoNoites + " noites." : "";
+      var gente = +$("#adultos").value + +$("#criancas").value, cap = c.capacidade || 0;
+      warn.textContent = cap && gente > cap * 2 ? "Os 2 estúdios juntos recebem até " + cap * 2 + " pessoas."
+        : cap && gente > cap * nUnits() ? "Cada estúdio recebe até " + cap + " pessoas. Para " + gente + ", escolha os 2 estúdios."
+        : c.minimoNoites && n && n < c.minimoNoites ? "Atenção: a estadia mínima é de " + c.minimoNoites + " noites." : "";
       wa.href = AC.waLink(cfg, message());
     }
     var cal = new Calendar($("#calendar"), { blocked: avail.one, onChange: update });

@@ -30,6 +30,8 @@
     "description": "Dois estúdios privativos e climatizados em São José, na Grande Florianópolis, com cozinha equipada, Wi-Fi, Smart TV e estacionamento grátis.",
     "image": "https://recantodoslirios.github.io/assets/img/estudio-quarto-cozinha.jpg",
     "address": { "@type": "PostalAddress", "streetAddress": "Rua Maurino Prim", "addressLocality": "São José", "addressRegion": "SC", "addressCountry": "BR" },
+    "occupancy": { "@type": "QuantitativeValue", "maxValue": 2 },
+    "petsAllowed": false,
     "containedInPlace": { "@type": "LodgingBusiness", "name": "Recanto dos Lírios", "url": "https://recantodoslirios.github.io/" }
   }
   </script>
@@ -137,9 +139,9 @@
           <ul class="summary" id="sum"></ul>
           <div class="guests">
             <div class="field"><label for="adultos">Adultos</label>
-              <select id="adultos"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+              <select id="adultos"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
             <div class="field"><label for="criancas">Crianças</label>
-              <select id="criancas"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+              <select id="criancas"><option selected>0</option><option>1</option><option>2</option><option>3</option></select></div>
           </div>
           <label id="pet-field" hidden style="display:flex;gap:10px;align-items:center;margin-top:16px;font-size:.95rem"><input type="checkbox" id="pet"> Vou levar meu pet</label>
           <p class="form__status err" id="req-warn" role="status"></p>

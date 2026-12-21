@@ -222,7 +222,7 @@
       sumBox.innerHTML = res.map(function (r) {
         var link = safeUrl(r.link);
         return '<div class="rating"><div class="rating__score"><span class="rating__star" aria-hidden="true">★</span>' + esc(r.nota) + '</div>' +
-          '<div class="rating__info"><strong>' + esc(r.total) + " avaliações no " + esc(r.origem || "") + "</strong>" +
+          '<div class="rating__info">' + (r.unidade ? '<span class="eyebrow">' + esc(r.unidade) + "</span>" : "") + "<strong>" + esc(r.total) + " avaliações no " + esc(r.origem || "") + "</strong>" +
           ((r.selos || []).length ? "<ul>" + r.selos.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ul>" : "") +
           (link ? '<a href="' + esc(link) + '" target="_blank" rel="noopener">Ver todas as avaliações no ' + esc(r.origem || "anúncio") + " →</a>" : "") +
           "</div></div>";
@@ -245,7 +245,7 @@
       var n = Math.max(0, Math.min(5, Math.round(Number(d.nota) || 0)));
       return '<figure class="review reveal' + (String(d.texto).length > 220 ? " review--long" : "") + '">' + (n ? '<div class="stars" aria-label="Nota ' + n + ' de 5">' + "★★★★★".slice(0, n) + "</div>" : "") +
         "<blockquote>“" + esc(d.texto) + "”</blockquote><figcaption>" +
-        "<span>" + esc(d.nome) + (d.origem ? " · " + esc(d.origem) : "") + (d.data ? " · " + esc(d.data) : "") + "</span></figcaption></figure>";
+        "<span>" + esc(d.nome) + (d.unidade ? " · " + esc(d.unidade) : "") + (d.origem ? " · " + esc(d.origem) : "") + (d.data ? " · " + esc(d.data) : "") + "</span></figcaption></figure>";
     }).join("");
     observeNew(box);
     var LIMIT = window.innerWidth < 700 ? 3 : 6, figs = $all(".review", box);

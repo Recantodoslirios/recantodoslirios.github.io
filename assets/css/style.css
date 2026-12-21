@@ -811,3 +811,11 @@ html { scroll-padding-top: 88px; }
   .contact__channels li { grid-template-columns: 1fr; gap: 4px; padding: 14px 0; }
   .contact__channels li > span { padding-top: 0; }
 }
+
+/* avaliações: sem a margem padrão do <figure>; notas dos 2 estúdios uma embaixo da outra no celular */
+.review { margin: 0; }
+#facts li > span:first-child { white-space: nowrap; }
+@media (max-width: 700px) {
+  .reviews-summary { flex-direction: column; overflow: visible; margin-left: 0; margin-right: 0; padding: 0; }
+  .reviews-summary > * { flex: none; width: 100%; }
+}
